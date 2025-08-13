@@ -1,0 +1,5 @@
+"dataset_name": "high_school_mathematics"
+"include": "_default_mmlu_redux_template_yaml"
+"tag": "mmlu_redux_high_school_mathematics_tasks"
+"task": "mmlu_redux_high_school_mathematics"
+"task_alias": "high_school_mathematics"

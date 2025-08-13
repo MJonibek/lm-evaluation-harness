@@ -1,0 +1,5 @@
+"dataset_name": "professional_accounting"
+"include": "_default_mmlu_redux_template_yaml"
+"tag": "mmlu_redux_professional_accounting_tasks"
+"task": "mmlu_redux_professional_accounting"
+"task_alias": "professional_accounting"

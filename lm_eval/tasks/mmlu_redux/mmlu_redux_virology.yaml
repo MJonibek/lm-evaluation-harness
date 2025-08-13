@@ -1,0 +1,5 @@
+"dataset_name": "virology"
+"include": "_default_mmlu_redux_template_yaml"
+"tag": "mmlu_redux_virology_tasks"
+"task": "mmlu_redux_virology"
+"task_alias": "virology"

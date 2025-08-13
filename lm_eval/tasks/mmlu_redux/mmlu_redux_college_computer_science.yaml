@@ -1,0 +1,5 @@
+"dataset_name": "college_computer_science"
+"include": "_default_mmlu_redux_template_yaml"
+"tag": "mmlu_redux_college_computer_science_tasks"
+"task": "mmlu_redux_college_computer_science"
+"task_alias": "college_computer_science"

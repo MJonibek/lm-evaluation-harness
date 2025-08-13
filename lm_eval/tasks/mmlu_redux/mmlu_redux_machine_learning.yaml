@@ -1,0 +1,5 @@
+"dataset_name": "machine_learning"
+"include": "_default_mmlu_redux_template_yaml"
+"tag": "mmlu_redux_machine_learning_tasks"
+"task": "mmlu_redux_machine_learning"
+"task_alias": "machine_learning"

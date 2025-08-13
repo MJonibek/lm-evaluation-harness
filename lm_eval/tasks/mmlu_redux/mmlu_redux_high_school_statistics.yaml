@@ -1,0 +1,5 @@
+"dataset_name": "high_school_statistics"
+"include": "_default_mmlu_redux_template_yaml"
+"tag": "mmlu_redux_high_school_statistics_tasks"
+"task": "mmlu_redux_high_school_statistics"
+"task_alias": "high_school_statistics"

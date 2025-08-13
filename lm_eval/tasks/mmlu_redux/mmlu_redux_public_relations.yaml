@@ -1,0 +1,5 @@
+"dataset_name": "public_relations"
+"include": "_default_mmlu_redux_template_yaml"
+"tag": "mmlu_redux_public_relations_tasks"
+"task": "mmlu_redux_public_relations"
+"task_alias": "public_relations"

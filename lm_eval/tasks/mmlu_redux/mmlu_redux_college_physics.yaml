@@ -1,0 +1,5 @@
+"dataset_name": "college_physics"
+"include": "_default_mmlu_redux_template_yaml"
+"tag": "mmlu_redux_college_physics_tasks"
+"task": "mmlu_redux_college_physics"
+"task_alias": "college_physics"

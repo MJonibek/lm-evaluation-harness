@@ -1,0 +1,5 @@
+"dataset_name": "college_medicine"
+"include": "_default_mmlu_redux_template_yaml"
+"tag": "mmlu_redux_college_medicine_tasks"
+"task": "mmlu_redux_college_medicine"
+"task_alias": "college_medicine"

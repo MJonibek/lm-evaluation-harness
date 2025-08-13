@@ -1,0 +1,5 @@
+"dataset_name": "clinical_knowledge"
+"include": "_default_mmlu_redux_template_yaml"
+"tag": "mmlu_redux_clinical_knowledge_tasks"
+"task": "mmlu_redux_clinical_knowledge"
+"task_alias": "clinical_knowledge"
